@@ -1,0 +1,946 @@
+/*
+    Name:       MyCourses Dark Mode
+    Version:    2.3
+*/
+
+html {
+    --dark_color: #232323;
+    --less_dark_color: #393939;
+    --hover_color: #4a4a4a;
+    --less_dark_color_transparent: #393939ab;
+    --primary_text_color: #fdfaf0;
+    --primary_text_color_a: #fafdeb26;
+    --secondary_text_color: #fafdeb;
+    --course-image-card-height: 200px !important;
+}
+
+html,
+body,
+.d2l-navigation-s,
+.d2l-navigation-s-button-highlight,
+.d2l-dropdown-opener,
+.dco_c
+  {
+    background:  var(--dark_color) !important;
+    color: var(--primary_text_color);
+  }
+
+/*
+don't remember why i had this
+aside.v-navigation-drawer.v-navigation-drawer--clipped.v-navigation-drawer--fixed.v-navigation-drawer--open.theme--light {
+    background-color: #db3636 !important;
+}
+*/
+/*pushes notification tab to bottom*/
+.homepage-col-6 {
+    width: 100%;
+}
+
+.homepage-row {
+    clear: both;
+    width: 100%;
+    float: left;
+    margin-left: 0%;
+    margin-right: 0;
+}
+
+/*Course progress sidebar */
+.daylight .d2l-datalist-nesteditem-accordion,
+.daylight .d2l-datalist-nesteditem-accordion > .d2l-datalist-item-content.d2l-datalist-item-content-first {
+    background: #393939;
+}
+
+.daylight .d2l-datalist > .d2l-datalist-nesteditem-accordion .d2l-datalist > .d2l-datalist-nesteditem-accordion.d2l-le-DataListItem-Selected > .d2l-datalist-item-content.d2l-datalist-item-content-first {
+    background: #393939;
+}
+
+.d2l_1_43_932 {
+    background-color: #393939;
+}
+
+.d2l-datalist-style1 > .d2l-datalist {
+    padding-bottom: 0rem;
+}
+
+.daylight .d2l-datalist-nesteditem-accordion.d2l-datalist-nesteditem-accordion-open,
+.daylight .d2l-datalist-nesteditem-accordion.d2l-datalist-nesteditem-accordion-open > .d2l-datalist-item-content.d2l-datalist-item-content-first {
+    background: #d694ae;
+}
+
+/*grades section*/
+.d2l-table > * > tr,
+d2l-tr {
+    background-color: #23395d;
+    color: var(--primary_text_color);
+}
+
+.daylight .d_ggl1 {
+    background-color: #95395c;
+    /*color: var(--dark_color); */
+}
+
+.d2l-table {
+    background-color: lavender;
+    /*#darkslateblue;*/
+    /*color: var(--dark_color); */
+}
+
+.d2l-dropdown-content-width {
+    background-color: var(--dark_color);
+}
+
+.d2l-table > tbody,
+d2l-tbody {
+    background-color: var(--less_dark_color_transparent);
+}
+
+#d2l_body,
+.d2l-body {
+    background-color: var(--dark_color);
+}
+
+.d2l-navigation-header-container {
+    height: 80px;
+}
+
+.d2l-tiles-container {
+    background-color: var(--dark_color);
+}
+
+.d2l-navigation-gutters {
+    background-color: var(--dark_color);
+}
+
+.d2l-navigation-s {
+    background-color: var(--dark_color);
+}
+
+.d2l-branding-navigation-background-color {
+    background-color: var(--dark_color);
+}
+
+.daylight .d2l-collapsepane .d2l-collapsepane-header {
+    background: #e6e6fa8f;
+}
+
+.d2l-navigation-s-header-logo-area a.d2l-navigation-s-link,
+.d2l-navigation-s-header-logo-area a.d2l-navigation-s-link:link,
+.d2l-navigation-s-header-logo-area a.d2l-navigation-s-link:visited {
+    color: var(--primary_text_color);
+}
+
+.d2l-branding-navigation-dark-foreground-color a.d2l-navigation-s-link,
+.d2l-branding-navigation-dark-foreground-color a.d2l-navigation-s-link:link,
+.d2l-branding-navigation-dark-foreground-color a.d2l-navigation-s-link:visited,
+.d2l-branding-navigation-dark-foreground-color div.d2l-navigation-s-item > span {
+    color: var(--primary_text_color);
+}
+
+.d2l-typography {
+    background-color: var(--dark_color);
+}
+
+element.style {
+    background-color: var(--dark_color)
+}
+
+.homepage-col-8 {
+    width: 100%;
+}
+
+.d2l-branding-navigation-dark-foreground-color .d2l-navigation-s-group .d2l-navigation-s-group-text,
+.d2l-branding-navigation-dark-foreground-color .d2l-navigation-s-group .d2l-navigation-s-group-wrapper {
+    color: var(--primary_text_color);
+}
+
+.homepage-container * {
+    background-color: var(--less_dark_color_transparent);
+    border-radius: 10px;
+}
+
+.course-text {
+    color: var(--primary_text_color) !important;
+}
+
+.d2l-typography .d2l-htmlblock p {
+    color: var(--secondary_text_color);
+}
+
+h1.d2l-heading-1.module-header {
+    color: var(--primary_text_color);
+}
+
+#app #root-wrapper .module-display .module-inner-container .module-description-body {
+    color: var(--primary_text_color);
+}
+
+.d2l-widget-header .d2l-heading {
+    color: var(--primary_text_color);
+}
+
+.d2l-datalist-item-content > div {
+    color: var(--primary_text_color);
+}
+
+/*
+ * Keep actionable datalist rows on a single lighter hover colour instead of
+ * Brightspace's mixed hover treatment.
+ */
+.daylight .d2l-datalist-item.d2l-datalist-item-actionable.d2l-list-item-action-hover,
+.daylight .d2l-datalist-item.d2l-datalist-item-actionable:hover,
+.daylight .d2l-datalist-item.d2l-datalist-item-actionable.d2l-list-item-action-hover > .d2l-datalist-item-content,
+.daylight .d2l-datalist-item.d2l-datalist-item-actionable:hover > .d2l-datalist-item-content,
+.daylight .d2l-datalist-item.d2l-datalist-item-actionable.d2l-list-item-action-hover > .d2l-datalist-item-content > div,
+.daylight .d2l-datalist-item.d2l-datalist-item-actionable:hover > .d2l-datalist-item-content > div,
+.daylight .d2l-datalist-item.d2l-datalist-item-actionable.d2l-list-item-action-hover .d2l-inline,
+.daylight .d2l-datalist-item.d2l-datalist-item-actionable:hover .d2l-inline,
+.daylight .d2l-datalist-item.d2l-datalist-item-actionable.d2l-list-item-action-hover .d2l-textblock,
+.daylight .d2l-datalist-item.d2l-datalist-item-actionable:hover .d2l-textblock {
+    background-color: var(--hover_color) !important;
+    color: var(--primary_text_color) !important;
+}
+
+/*fails do to shadow root
+.grid-container {
+    color: var(--primary_text_color);
+}
+.d2l-floating-buttons-container {
+    background-color: rgba(57, 57, 57, .96);
+    box-shadow: rgb(0 0 0 / 0.4) 0px -2px 4px;
+}
+*/
+.d2l-max-width {
+    color: var(--primary_text_color);
+    background-color: var(--dark_color);
+}
+
+.d2l-typography .d2l-heading-1,
+.d2l-typography .d2l-heading-2,
+.d2l-typography .d2l-heading-3,
+.d2l-typography .d2l-heading-4,
+.d2l-typography .vui-heading-1,
+.d2l-typography .vui-heading-2,
+.d2l-typography .vui-heading-3,
+.d2l-typography .vui-heading-4 {
+    color: var(--primary_text_color);
+}
+
+
+/* Header bar rainbow thingy */
+@keyframes colorchanger {
+    0% {
+        --d2l-branding-primary-color: #45A3E5;
+    }
+    2% {
+        --d2l-branding-primary-color: #48A6D5;
+    }
+    4% {
+        --d2l-branding-primary-color: #4BA8C6;
+    }
+    6% {
+        --d2l-branding-primary-color: #4EABB6;
+    }
+    8% {
+        --d2l-branding-primary-color: #51ADA6;
+    }
+    10% {
+        --d2l-branding-primary-color: #54B097;
+    }
+    12% {
+        --d2l-branding-primary-color: #57B287;
+    }
+    14% {
+        --d2l-branding-primary-color: #5AB578;
+    }
+    16% {
+        --d2l-branding-primary-color: #5DB768;
+    }
+    18% {
+        --d2l-branding-primary-color: #60BA58;
+    }
+    20% {
+        --d2l-branding-primary-color: #63BC49;
+    }
+    22% {
+        --d2l-branding-primary-color: #66bf39;
+    }
+    24% {
+        --d2l-branding-primary-color: #72B735;
+    }
+    26% {
+        --d2l-branding-primary-color: #7EAF31;
+    }
+    28% {
+        --d2l-branding-primary-color: #8AA72E;
+    }
+    30% {
+        --d2l-branding-primary-color: #969F2A;
+    }
+    32% {
+        --d2l-branding-primary-color: #A29726;
+    }
+    34% {
+        --d2l-branding-primary-color: #AF8F22;
+    }
+    36% {
+        --d2l-branding-primary-color: #BB871E;
+    }
+    38% {
+        --d2l-branding-primary-color: #C77F1A;
+    }
+    40% {
+        --d2l-branding-primary-color: #D37717;
+    }
+    42% {
+        --d2l-branding-primary-color: #DF6F13;
+    }
+    44% {
+        --d2l-branding-primary-color: #EB670F;
+    }
+    46% {
+        --d2l-branding-primary-color: #ED6215;
+    }
+    48% {
+        --d2l-branding-primary-color: #EF5E1C;
+    }
+    50% {
+        --d2l-branding-primary-color: #F05922;
+    }
+    52% {
+        --d2l-branding-primary-color: #F25428;
+    }
+    54% {
+        --d2l-branding-primary-color: #F44F2F;
+    }
+    56% {
+        --d2l-branding-primary-color: #F64B35;
+    }
+    58% {
+        --d2l-branding-primary-color: #F8463C;
+    }
+    60% {
+        --d2l-branding-primary-color: #FA4142;
+    }
+    62% {
+        --d2l-branding-primary-color: #FB3C48;
+    }
+    64% {
+        --d2l-branding-primary-color: #FD384F;
+    }
+    66% {
+        --d2l-branding-primary-color: #FF3355;
+    }
+    68% {
+        --d2l-branding-primary-color: #F4355F;
+    }
+    70% {
+        --d2l-branding-primary-color: #E93868;
+    }
+    72% {
+        --d2l-branding-primary-color: #DE3A72;
+    }
+    74% {
+        --d2l-branding-primary-color: #D33C7C;
+    }
+    76% {
+        --d2l-branding-primary-color: #C83E85;
+    }
+    78% {
+        --d2l-branding-primary-color: #BD418F;
+    }
+    80% {
+        --d2l-branding-primary-color: #B24398;
+    }
+    82% {
+        --d2l-branding-primary-color: #A745A2;
+    }
+    84% {
+        --d2l-branding-primary-color: #9C47AC;
+    }
+    86% {
+        --d2l-branding-primary-color: #914AB5;
+    }
+    88% {
+        --d2l-branding-primary-color: #864CBF;
+    }
+    90% {
+        --d2l-branding-primary-color: #7B5BC5;
+    }
+    92% {
+        --d2l-branding-primary-color: #7069CC;
+    }
+    94% {
+        --d2l-branding-primary-color: #6678D2;
+    }
+    96% {
+        --d2l-branding-primary-color: #5F82D6;
+    }
+    98% {
+        --d2l-branding-primary-color: #578BDB;
+    }
+    100% {
+        --d2l-branding-primary-color: #5095DF;
+    }
+}
+
+
+html {
+    -webkit-animation: colorchanger 20s infinite;
+    animation: colorchanger 20s infinite;
+    -webkit-animation-direction: alternate;
+    animation-direction: alternate;
+    --d2l-branding-primary-color: #804167d1;
+}
+
+
+/*START assignment submit*/
+h1.d2l-heading.vui-heading-3 {
+    color: var(--primary_text_color);
+}
+
+.ddial_o2 {
+    background-color: var(--less_dark_color);
+}
+
+span.d2l-textblock {
+    color: var(--secondary_text_color);
+}
+
+div#MFI_control {
+    background-color: var(--dark_color);
+}
+
+.d2l-fileinput-drop-msg {
+    color: var(--secondary_text_color);
+}
+
+.d2l-fileinput-maxsize-msg {
+    color: var(--secondary_text_color);
+}
+
+/*border ??
+.d2l-dialog-mvc .d2l-dialog-inner, .ddial_o2 {
+}
+*/
+/*END assignment submit*/
+.cclangsel {
+    background-color: var(--dark_color);
+}
+
+.theme--light.v-input:not(.v-input--is-disabled) input,
+.theme--light.v-input:not(.v-input--is-disabled) textarea {
+    color: var(--primary_text_color);
+}
+
+/*sidebar*/
+.d2l-twopanelselector-side-bg.d2l-twopanelselector-side-sep,
+.d2l-twopanelselector-side.d2l-twopanelselector-side-sep {
+    border-right: 1px solid #e3e9f1;
+    background: linear-gradient(90deg, var(--primary_text_color_a) 0, var(--dark_color) 320px);
+}
+
+/*
+ * Override the two‑pane selector side panel (sidebar).  Brightspace applies a
+ * gradient background to elements with classes `.d2l-twopanelselector-side` and
+ * `.d2l-twopanelselector-side-bg` when combined with `.d2l-twopanelselector-side-sep`.  The
+ * user requested to remove this gradient and use a solid background colour (#393939).
+ * We therefore set the background to `var(--less_dark_color)` (#393939) and keep
+ * the existing border.  The `!important` flag ensures this rule overrides the
+ * earlier gradient definition.
+ */
+.d2l-twopanelselector-side.d2l-twopanelselector-side-sep,
+.d2l-twopanelselector-side-bg.d2l-twopanelselector-side-sep {
+    background: var(--less_dark_color) !important;
+}
+.daylight #ContentModuleTree a.d2l-le-TreeAccordionItem-anchor,
+.daylight #ContentModuleTree a.d2l-le-TreeAccordionItem-anchor:link,
+.daylight #ContentModuleTree a.d2l-le-TreeAccordionItem-anchor:visited,
+.daylight #ContentModuleTree a.d2l-le-TreeAccordionItem-anchor:hover,
+.daylight #ContentModuleTree a.d2l-le-TreeAccordionItem-anchor:focus {
+    color: var(--secondary_text_color);
+}
+
+.daylight .d2l-le-disc-post {
+    background-color: var(--dark_color);
+}
+
+.homepage-container * {
+    /* Override any previous colour definitions: ensure text is light */
+    color: var(--primary_text_color);
+}
+
+/* Ensure widget tiles use dark backgrounds and light text */
+.d2l-widget.d2l-tile,
+.d2l-widget.d2l-tile.d2l-widget-padding-full.d2l-custom-widget {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+
+/* Apply light text to all elements inside widget tiles */
+.d2l-widget.d2l-tile *,
+.d2l-widget.d2l-tile.d2l-widget-padding-full.d2l-custom-widget * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Force D2L widgets that are marked up as regions to use our dark palette.  The
+ * Brightspace home page wraps many widgets in a <div role="region" class="d2l-widget …">
+ * element.  Without these overrides the widget backgrounds remain light.  The
+ * following rules darken the containers and ensure all descendant text is white.
+ */
+div[role="region"].d2l-widget,
+div[role="region"].d2l-widget.d2l-tile,
+div[role="region"].d2l-widget.d2l-tile.d2l-widget-padding-full.d2l-custom-widget {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+    border-color: var(--dark_color) !important;
+}
+div[role="region"].d2l-widget *,
+div[role="region"].d2l-widget.d2l-tile *,
+div[role="region"].d2l-widget.d2l-tile.d2l-widget-padding-full.d2l-custom-widget * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Override specific Brightspace containers that may have inline styles forcing
+ * a white background.  Some elements, like <div class="dco_c" style="background-color:#FFF;">
+ * use inline background colours that override our earlier rules.  To ensure
+ * they respect the dark palette, we explicitly set the background colour and
+ * text colour with !important.  Similarly, the homepage-row container should
+ * use the base dark colour (#232323) rather than the semi‑transparent panel
+ * colour.  We also enforce white text on all descendants.
+ */
+.dco_c {
+    /* Use the lighter panel colour (#393939) instead of the base dark colour */
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.dco_c * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Adjustments for specific table and header combinations:
+ *
+ * Light panel colour (#393939) for certain composites:
+ *   - .d_hch.d_gl.d2l-table-cell-first
+ *   - .d_hch.d_gc
+ *   - .d_hch.d_gc.d2l-table-cell-last
+ *   - .d_hch.d_gw.d_gc
+ *   - .d_hch.d_gw.d_gc.d2l-table-cell-first
+ *   - .d_hch.d_gw.d_gc.d2l-table-cell-last
+ *   - .d2l-table-cell-first.d2l-table-cell-last
+ *
+ * Dark base colour (#232323) for others:
+ *   - .d_gn.d_gc.d2l-table-cell-last (overrides earlier light rule)
+ *   - .d2l-table-cell-first (ensures base dark except when combined with .d2l-table-cell-last)
+ *   - .dco.d2l-dates-text, .dco_c, .d_ich.d2l-table-cell-first, .d_gt,
+ *     .d_gc.d_gt, .d_gt.d2l-table-cell-last remain dark via existing rules.
+ */
+/* Light panel overrides */
+.d_hch.d_gc,
+.d_hch.d_gw.d_gc,
+.d_hch.d_gw.d_gc.d2l-table-cell-first,
+.d_hch.d_gw.d_gc.d2l-table-cell-last,
+.d2l-table-cell-first.d2l-table-cell-last {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+
+/* Dark overrides */
+.d_gn.d_gc.d2l-table-cell-last {
+    background-color: var(--dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * FINAL OVERRIDE FOR QUIZZES PAGE
+ *
+ * On the D2L quizzes list page, specific table cell combinations should
+ * remain aligned with the lighter dark panel colour (#393939) for
+ * readability.  We place these rules at the end of the stylesheet so that
+ * they override earlier dark assignments to the same classes.
+ */
+.d_hch.d_gl.d2l-table-cell-first,
+.d_hch.d_gc.d2l-table-cell-last {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.d_hch.d_gl.d2l-table-cell-first *,
+.d_hch.d_gc.d2l-table-cell-last * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Override grid header cells that are also the first table cell.  The
+ * general `.d2l-table-cell-first` rule sets a dark background (#232323),
+ * but we want grid header cells (and specific combinations with internal
+ * dynamic classes) to use the lighter panel colour (#393939).  These
+ * rules appear at the end of the stylesheet to override earlier
+ * declarations of equal specificity.
+ */
+.d2l-grid-header-cell.d2l-table-cell-first,
+.d2l-grid-header-cell.d2l_1_61_136.d2l_1_62_891.d2l-table-cell-first {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.d2l-grid-header-cell.d2l-table-cell-first *,
+.d2l-grid-header-cell.d2l_1_61_136.d2l_1_62_891.d2l-table-cell-first * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Override specific header cell and last cell combinations to use the
+ * lighter panel colour (#393939).  Earlier rules may have assigned these
+ * combinations the base dark colour because of their `.d2l-table-cell-first`
+ * or `.d2l-table-cell-last` classes.  Placing these rules here ensures
+ * they override those darker assignments.
+ */
+.d_hch.d_gl.d2l-table-cell-first,
+.d_hch.d_gc.d2l-table-cell-last {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.d_hch.d_gl.d2l-table-cell-first *,
+.d_hch.d_gc.d2l-table-cell-last * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Darken Brightspace collapse pane content.
+ *
+ * The user requested that panels with the class `.d2l-collapsepane-content` be
+ * fully darkened.  We use the base dark colour (#232323) and force white
+ * text on the container and its descendants.  Adding this rule here ensures
+ * it overrides any default styles that might apply lighter backgrounds.
+ */
+.d2l-collapsepane-content {
+    background-color: var(--dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.d2l-collapsepane-content * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Lighten Brightspace collapse pane headers.
+ *
+ * The user has requested that the headers of collapse panes (class
+ * `.d2l-collapsepane-header`) use the lighter panel colour (#393939).
+ * We set the background and text colour accordingly, and ensure
+ * descendant elements inherit the white text for readability.
+ */
+.d2l-collapsepane-header {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.d2l-collapsepane-header * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Grid cell styling.
+ *
+ * The following classes are used by Brightspace grid tables.  The user
+ * requested that standard grid cells be fully dark (#232323) while grid
+ * header cells should use the lighter panel colour (#393939).  We also
+ * handle a specific combination of classes for last table cells.  Each rule
+ * includes `!important` to ensure our theme overrides any default styles.
+ */
+/* Darken regular grid cells and specific last-cell combination */
+.d2l-grid-cell,
+.d2l-grid-cell.d2l_1_75_53.d2l-table-cell-last {
+    background-color: var(--dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.d2l-grid-cell *,
+.d2l-grid-cell.d2l_1_75_53.d2l-table-cell-last * {
+    color: var(--primary_text_color) !important;
+}
+
+/* Lighten grid header cells */
+.d2l-grid-header-cell {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.d2l-grid-header-cell * {
+    color: var(--primary_text_color) !important;
+}
+
+/* Additional overrides for specific table cell combinations:
+ *
+ * These composite classes should use the lighter panel colour (#393939) rather
+ * than the base dark colour.  We assign `var(--less_dark_color)` here to
+ * ensure these elements stand out slightly from the regular dark cells.
+ */
+.d_hch.d_gl.d2l-table-cell-first,
+.d_hch.d_gc.d2l-table-cell-last {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.homepage-row {
+    background-color: var(--dark_color) !important;
+}
+.homepage-row * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Force homepage columns to use the base dark colour.  The Brightspace home page
+ * organizes widgets into columns (homepage-col-4 and homepage-col-8) that may
+ * inherit a light background.  We override them to ensure a dark background
+ * (#232323 from --dark_color) and white text on all descendants.
+ */
+.homepage-col-4,
+.homepage-col-8 {
+    background-color: var(--dark_color) !important;
+}
+.homepage-col-4 *,
+.homepage-col-8 * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Ensure navigation links and items use white text.  Some D2L navigation
+ * components (classes .d2l-navigation-s-link and .d2l-navigation-s-item) may
+ * inherit darker colours from Brightspace; override them to use the
+ * primary light text colour.
+ */
+.d2l-navigation-s-link,
+.d2l-navigation-s-link:link,
+.d2l-navigation-s-link:visited,
+.d2l-navigation-s-item {
+    color: var(--primary_text_color) !important;
+}
+.d2l-navigation-s-item * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Additional table and panel fixes:
+ * - .d_ggl2.d_dbold should use the base dark colour and white text.
+ *   These classes appear on some table cells or panels that were still
+ *   displaying a white background.  We override both background and text
+ *   colour.
+ * - .d2l-table-cell-first, .d_gn, and the combination .d_gn.d_gc.d2l-table-cell-last
+ *   should use the lighter dark panel colour (#393939) and white text.  This
+ *   ensures that table cells maintain contrast within the dark theme.
+ */
+.d_ggl2.d_dbold {
+    background-color: var(--dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.d_ggl2.d_dbold * {
+    color: var(--primary_text_color) !important;
+}
+.d2l-table-cell-first,
+.d_gn,
+.d_gn.d_gc.d2l-table-cell-last {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Apply dark panel colour to additional elements:
+ *  - .d_gt and .d_gc are table-related classes that should use the lighter dark
+ *    colour (#393939).
+ *  - The combination .d_gt.d2l-table-cell-last should also be styled the same.
+ *  - For folder names (.dco.d2l-foldername) and the generic container .dco_c,
+ *    we apply the lighter panel colour instead of the darker one.  This ensures
+ *    that lists of folders and other similar panels blend with the dark theme.
+ */
+.d_gt,
+.d_gc,
+.d_gt.d2l-table-cell-last {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.dco.d2l-foldername {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.dco.d2l-foldername * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Additional container fixes:
+ * The following composite classes need to use the base dark colour (#232323) and
+ * white text.  These are applied to various grid and header containers that
+ * were still light:
+ *   - .d_hch.d_gw.d_gc
+ *   - .d_hch.d_gl
+ *   - .d_hch.d_gc
+ *   - .d2l-grid-container
+ */
+.d_hch.d_gw.d_gc,
+.d_hch.d_gl,
+.d_hch.d_gc,
+.d2l-grid-container {
+    background-color: var(--dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.d_hch.d_gw.d_gc *,
+.d_hch.d_gl *,
+.d_hch.d_gc *,
+.d2l-grid-container * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Override .d_gn to use the base dark colour (#232323) instead of the panel colour.  We
+ * retain white text.  This rule appears after the earlier .d_gn definition to
+ * override it despite the same specificity, and we include !important to take
+ * precedence over any prior !important declarations.
+ */
+.d_gn {
+    background-color: var(--dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Style select elements.  Elements with the class .d2l-select should use the
+ * lighter dark panel colour (#393939) with white text for contrast.  Apply
+ * the colour to both the element and its descendants.
+ */
+.d2l-select {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.d2l-select * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Override certain table cell and header combinations to adjust between the
+ * lighter dark panel (#393939) and the base dark colour (#232323).
+ *
+ * The following composites should use the lighter panel colour:
+ *   - .d_hch.d_gw.d_gc
+ *   - .d_hch.d_gw.d_gc.d2l-table-cell-first
+ *   - .d_hch.d_gw.d_gc.d2l-table-cell-last
+ *   - .d2l-table-cell-first.d2l-table-cell-last
+ * These rules override earlier definitions that set .d_hch.d_gw.d_gc to the
+ * darker colour.
+ */
+.d_hch.d_gw.d_gc,
+.d_hch.d_gw.d_gc.d2l-table-cell-first,
+.d_hch.d_gw.d_gc.d2l-table-cell-last,
+.d2l-table-cell-first.d2l-table-cell-last {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * The following classes should use the base dark colour (#232323):
+ *   - .d_ich.d2l-table-cell-first
+ *   - .d_gt
+ *   - .d_gc.d_gt
+ *   - .d_gt.d2l-table-cell-last
+ * These rules override earlier assignments where .d_gt was given the lighter
+ * panel colour.  Setting !important ensures precedence.
+ */
+.d_ich.d2l-table-cell-first,
+.d_gt,
+.d_gc.d_gt,
+.d_gt.d2l-table-cell-last {
+    background-color: var(--dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * Override individual table cells and date panels:
+ * - .d2l-table-cell-first should normally use the base dark colour (#232323).  We
+ *   override the earlier lighter rule.  More specific selectors (e.g.,
+ *   .d2l-table-cell-first.d2l-table-cell-last) will still take precedence and use
+ *   the lighter panel colour.
+ * - .dco.d2l-dates-text elements and their descendants should use the base
+ *   dark colour.  These often display dates in course widgets.
+ * - .dco_c should revert to the base dark colour (#232323) instead of the
+ *   lighter panel colour; this overrides our previous change.
+ */
+.d2l-table-cell-first {
+    background-color: var(--dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.dco.d2l-dates-text {
+    background-color: var(--dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.dco.d2l-dates-text * {
+    color: var(--primary_text_color) !important;
+}
+.dco_c {
+    background-color: var(--dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+.dco_c * {
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * FINAL OVERRIDES (v16)
+ *
+ * Some containers that previously defaulted to the base dark colour (#232323)
+ * should instead use the lighter panel colour (#393939) for better contrast.
+ * In particular, <div> elements with the classes below should adopt the
+ * lighter dark colour.  Because earlier rules set `.d_hch.d_gc` to the
+ * base dark colour, we add this override near the end of the stylesheet to
+ * ensure it takes precedence.
+ */
+.d_hch.d_gc {
+    background-color: var(--less_dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+
+/*
+ * The combination .d_gn.d_gc.d2l-table-cell-last should use the base dark colour
+ * (#232323) rather than the lighter panel colour.  Earlier in this file,
+ * .d_gn.d_gc.d2l-table-cell-last was assigned the lighter colour in a
+ * general rule, so we add this override at the end to ensure the darker
+ * background takes precedence.
+ */
+.d_gn.d_gc.d2l-table-cell-last {
+    background-color: var(--dark_color) !important;
+    color: var(--primary_text_color) !important;
+}
+
+/* ===============================
+   Grades → My Grades overrides
+   =============================== */
+
+/* Panel-style headers */
+.d_hch.d_gr,
+.d_hch.d_gl.d2l-table-cell-last {
+    background-color: #393939 !important;
+    color: #ffffff !important;
+}
+
+/* Dark base cells */
+.d2l-table-cell-first,
+.d_gn,
+.d_gn.d_gc.d2l-table-cell-last {
+    background-color: #232323 !important;
+    color: #ffffff !important;
+}
+
+/*gwan easy*/
+
+/* Content viewer: force emphasized secondary text to white on content pages */
+html.tmu-d2l-viewcontent-page .d2l-textblock.d2l-textblock-secondary.vui-emphasis {
+    color: #ffffff !important;
+}
+
+/* Calendar: align panel and page header backgrounds with the lighter dark surface */
+html.tmu-d2l-calendar-page .d2l-panel,
+html.tmu-d2l-calendar-page .d2l-page-header.d2l-page-header-dark,
+html.tmu-d2l-calendar-page .d2l-column-side-padding,
+html.tmu-d2l-calendar-page .d2l-column-side-bg,
+html.tmu-d2l-calendar-page .d2l-column-flip-side {
+    background-color: #393939 !important;
+}
+
+/* Quizzing user pages: keep score panels on the base dark surface */
+html.tmu-d2l-quizzing-user-page .dco.score.d2l-body-standard {
+    background-color: #232323 !important;
+}

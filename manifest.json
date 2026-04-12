@@ -1,0 +1,25 @@
+{
+  "name": "TMU D2L Dark Mode",
+  "version": "2.3",
+  "manifest_version": 3,
+  "description": "Dark mode on the Toronto Metropolitan University Brightspace/D2L page.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://courses.torontomu.ca/d2l*"
+      ],
+      "css": [
+        "style.css"
+      ],
+      "js": [
+        "darkreader.min.js",
+        "content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "permissions": [],
+  "host_permissions": [
+    "https://courses.torontomu.ca/*"
+  ]
+}
